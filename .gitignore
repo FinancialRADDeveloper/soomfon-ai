@@ -1,0 +1,18 @@
+# Runtime state
+logs/
+state/*.local.json
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# AutoHotkey temp or local artifacts
+*.bak
