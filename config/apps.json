@@ -1,0 +1,126 @@
+{
+  "defaultTarget": "chatgpt",
+  "voiceProvider": {
+    "id": "wispr-flow",
+    "displayName": "Wispr Flow",
+    "mode": "manual-send",
+    "hotkey": "",
+    "notes": [
+      "Set the global Wispr Flow dictation shortcut locally.",
+      "The Talk action should focus the active AI target before triggering Wispr Flow."
+    ]
+  },
+  "targets": [
+    {
+      "id": "claude",
+      "displayName": "Claude",
+      "platform": "windows",
+      "launch": {
+        "type": "manual",
+        "command": ""
+      },
+      "windowMatch": {
+        "titleContains": [
+          "Claude"
+        ],
+        "processNames": []
+      },
+      "actions": {
+        "focusInput": {
+          "type": "script",
+          "script": "scripts/focus-claude.ahk"
+        },
+        "newConversation": {
+          "type": "hotkey",
+          "keys": ""
+        },
+        "send": {
+          "type": "hotkey",
+          "keys": ""
+        },
+        "approve": {
+          "type": "script",
+          "script": "scripts/approve-claude.ahk"
+        },
+        "stop": {
+          "type": "hotkey",
+          "keys": "Esc"
+        }
+      }
+    },
+    {
+      "id": "chatgpt",
+      "displayName": "ChatGPT Desktop",
+      "platform": "windows",
+      "launch": {
+        "type": "manual",
+        "command": ""
+      },
+      "windowMatch": {
+        "titleContains": [
+          "ChatGPT"
+        ],
+        "processNames": []
+      },
+      "actions": {
+        "focusInput": {
+          "type": "script",
+          "script": "scripts/focus-chatgpt.ahk"
+        },
+        "newConversation": {
+          "type": "hotkey",
+          "keys": ""
+        },
+        "send": {
+          "type": "hotkey",
+          "keys": ""
+        },
+        "approve": {
+          "type": "script",
+          "script": "scripts/approve-chatgpt.ahk"
+        },
+        "stop": {
+          "type": "hotkey",
+          "keys": "Esc"
+        }
+      }
+    },
+    {
+      "id": "codex",
+      "displayName": "Codex",
+      "platform": "windows",
+      "launch": {
+        "type": "manual",
+        "command": ""
+      },
+      "windowMatch": {
+        "titleContains": [
+          "Codex"
+        ],
+        "processNames": []
+      },
+      "actions": {
+        "focusInput": {
+          "type": "script",
+          "script": "scripts/focus-codex.ahk"
+        },
+        "newConversation": {
+          "type": "script",
+          "script": "scripts/new-codex-task.ahk"
+        },
+        "send": {
+          "type": "hotkey",
+          "keys": ""
+        },
+        "approve": {
+          "type": "script",
+          "script": "scripts/approve-codex.ahk"
+        },
+        "stop": {
+          "type": "hotkey",
+          "keys": "Esc"
+        }
+      }
+    }
+  ]
+}

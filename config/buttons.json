@@ -1,0 +1,60 @@
+{
+  "buttons": [
+    {
+      "id": "talk",
+      "slot": 1,
+      "label": "Talk",
+      "action": "talk",
+      "iconKey": "talk",
+      "stateBinding": "voice"
+    },
+    {
+      "id": "new",
+      "slot": 2,
+      "label": "New",
+      "action": "newConversation",
+      "iconKey": "new",
+      "stateBinding": "target"
+    },
+    {
+      "id": "send",
+      "slot": 3,
+      "label": "Send",
+      "action": "send",
+      "iconKey": "send",
+      "stateBinding": "task"
+    },
+    {
+      "id": "approve",
+      "slot": 4,
+      "label": "Approve",
+      "action": "approve",
+      "iconKey": "approve",
+      "stateBinding": "task"
+    },
+    {
+      "id": "stop",
+      "slot": 5,
+      "label": "Stop",
+      "action": "stop",
+      "iconKey": "stop",
+      "stateBinding": "task"
+    },
+    {
+      "id": "switch",
+      "slot": 6,
+      "label": "Switch",
+      "action": "switchTarget",
+      "iconKey": "switch",
+      "stateBinding": "target"
+    }
+  ],
+  "states": [
+    "idle",
+    "active",
+    "waiting",
+    "success",
+    "error",
+    "disabled"
+  ]
+}

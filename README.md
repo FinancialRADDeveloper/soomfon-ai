@@ -46,6 +46,19 @@ logs/
 deploy/
 ```
 
+## Configuration model
+
+The first implementation is intentionally configuration-first.
+
+- [config/apps.json](C:\Code\soomfon-ai\config\apps.json) defines target app drivers and focus behavior.
+- [config/buttons.json](C:\Code\soomfon-ai\config\buttons.json) defines the 6-button actions and state bindings.
+- [config/profiles.json](C:\Code\soomfon-ai\config\profiles.json) defines the page layouts for universal AI, writing, and developer workflows.
+
+This keeps the automation layer understandable and gives future PRs a stable contract to build on.
+
 ## Status
 
-Initial bootstrap in progress.
+- `main`
+  Bootstrap repository structure complete.
+- `agent/add-core-config-model`
+  Initial app, button, and profile configuration in progress.
