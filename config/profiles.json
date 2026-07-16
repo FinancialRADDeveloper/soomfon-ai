@@ -1,0 +1,44 @@
+{
+  "defaultProfile": "universal-ai",
+  "profiles": [
+    {
+      "id": "universal-ai",
+      "displayName": "Universal AI",
+      "description": "Primary 6-button control surface for Claude, ChatGPT, and Codex.",
+      "buttons": [
+        "talk",
+        "new",
+        "send",
+        "approve",
+        "stop",
+        "switch"
+      ]
+    },
+    {
+      "id": "writing",
+      "displayName": "Writing",
+      "description": "Prompt and editing shortcuts for drafting, rewriting, and summarizing.",
+      "buttons": [
+        "talk",
+        "rewrite",
+        "summarize",
+        "tone",
+        "translate",
+        "switch"
+      ]
+    },
+    {
+      "id": "developer",
+      "displayName": "Developer",
+      "description": "Developer-focused actions for Codex, terminals, and patch review workflows.",
+      "buttons": [
+        "talk",
+        "newCodexTask",
+        "send",
+        "approve",
+        "stop",
+        "switch"
+      ]
+    }
+  ]
+}

@@ -164,6 +164,16 @@ Defines button labels, icons, actions, and state bindings.
 
 Defines page-level layouts such as universal AI, writing, and developer modes.
 
+### Initial implementation note
+
+The repository now includes starter config files for:
+
+- app drivers
+- button actions
+- page profiles
+
+Those files are intended to stabilize the shape of the system before the automation scripts are added.
+
 ## Visual system
 
 ### Buttons
